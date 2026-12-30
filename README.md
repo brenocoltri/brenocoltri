@@ -1,4 +1,3 @@
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Breno%20Coltri%20|%20Data%20Scientist&fontSize=36&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
 <div align="center">
@@ -111,68 +110,6 @@ Dashboard interativo em Power BI com KPIs financeiros, análise de receita, desp
 
 ---
 
-## 💼 Projetos Técnicos no GitHub
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔍 Análise Exploratória Avançada
-
-EDA completa de dataset com +1M de registros, incluindo tratamento de missing values, detecção de outliers e correlações.
-
-**Stack:** Python, Pandas, NumPy, Seaborn, Plotly  
-**Status:** ✅ Completo
-
-[🔗 Ver repositório](https://github.com/seu-usuario/eda-avancada)
-
-</td>
-<td width="50%" valign="top">
-
-### 📉 Análise Estatística de Processos
-
-Ferramentas de controle estatístico de processos (CEP), incluindo cartas de controle, capacidade e análise de variância.
-
-**Stack:** Python, SciPy, Matplotlib, Statsmodels  
-**Status:** ✅ Completo
-
-[🔗 Ver repositório](https://github.com/seu-usuario/controle-estatistico)
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧮 Biblioteca de Modelos ML
-
-Coleção de modelos de Machine Learning com pipeline padronizado, validação cruzada e métricas automatizadas.
-
-**Stack:** Python, Scikit-learn, MLflow, Pandas  
-**Status:** ✅ Completo
-
-[🔗 Ver repositório](https://github.com/seu-usuario/ml-models)
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Dashboards Automatizados
-
-Scripts Python para geração automática de relatórios e dashboards a partir de dados brutos, com envio por email.
-
-**Stack:** Python, Plotly, Jinja2, SMTP  
-**Status:** ✅ Completo
-
-[🔗 Ver repositório](https://github.com/seu-usuario/auto-dashboards)
-
-</td>
-</tr>
-</table>
-
----
-
 ## ⚡ Stack & Tecnologias
 
 <table align="center">
@@ -238,7 +175,7 @@ Scripts Python para geração automática de relatórios e dashboards a partir d
 <br><b>MongoDB</b>
 </td>
 <td align="center" width="120">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="48" height="48" alt="AWS"/>
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/amazonwebservices/amazonwebservices-plain.svg" width="48" height="48" alt="AWS"/>
 <br><b>AWS</b>
 </td>
 </tr>
