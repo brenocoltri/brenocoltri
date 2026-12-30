@@ -2,113 +2,27 @@
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=BD93F9&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=80&lines=%F0%9F%94%AC+Cientista+de+Dados+%7C+Machine+Learning+%7C+Big+Data;%F0%9F%8F%85+Green+Belt+%7C+Governan%C3%A7a+de+Dados+%7C+Estat%C3%ADstica)
+# Olá, eu sou o Breno Coltri
 
-
-</div>
-
-
-<div align="center">
-
-# 👋 Olá, eu sou o **Breno Coltri** 👨🏻‍💻
-
-### 🔬 **Cientista de Dados | Lean Six Sigma Green Belt | Big Data**
-
-
-<br>
-
-Cientista de Dados e **Lean Six Sigma Green Belt** focado em otimizar processos e gerar **insights acionáveis**.
-Domínio em **Python**, **SQL**, **Machine Learning**, **Big Data** e dashboards executivos no **Power BI**.
-Experiência em transformar dados hospitalares/financeiros, reduzindo gargalos e maximizando resultados.
-Aplico o método **DMAIC** e **Governança de Dados** para construir pipelines e soluções ponta a ponta.
-Transformo dados brutos em decisões estratégicas de alto impacto para o negócio.
+**Cientista de Dados | Lean Six Sigma Green Belt**
 
 </div>
-
----
 
 ## 💻 Sobre mim
 
 Cientista de Dados graduado pela FATEC e certificado **Lean Six Sigma Green Belt**, com atuação focada em transformar grandes volumes de dados em **insights estratégicos e alta eficiência operacional**. Atuo em todo o ciclo de vida do dado, combinando **Python**, **SQL**, **Machine Learning** e **Power BI** com a metodologia **DMAIC** para otimizar processos, eliminar gargalos e acelerar resultados de negócio.
 
-Com sólida bagagem em gestão e inteligência de dados na área da saúde, possuo histórico comprovado na **reestruturação de fluxos financeiros, criação de relatórios estratégicos e integração de equipes multidisciplinares**. Unindo visão analítica e capacidade de execução, desenvolvo soluções que maximizam a lucratividade e garantem governança e conformidade de dados.
+Com sólida bagagem em gestão e inteligência de dados na área da saúde, tenho experiência em **reestruturação de fluxos financeiros, criação de relatórios estratégicos e integração de equipes multidisciplinares**. Unindo visão analítica e capacidade de execução, desenvolvo soluções que maximizam a lucratividade e garantem governança e conformidade de dados.
 
-Tenho foco no desenvolvimento de **pipelines de Big Data, modelagem preditiva avançada, dashboards executivos e LGPD**. Meu objetivo é aplicar arquiteturas robustas e análises estatísticas para apoiar tomadas de decisão de alto impacto e impulsionar a inovação contínua nas organizações.
+Venho me desenvolvendo em **pipelines de Big Data, modelagem preditiva avançada, dashboards executivos e LGPD**. Meu objetivo é aplicar arquiteturas robustas e análises estatísticas para apoiar tomadas de decisão de alto impacto e impulsionar a inovação contínua nas organizações.
 
-<br>
+## 💼 Projetos
 
-## 🚀 O que venho construindo
+### 📊 [Relatório de Vendas em Power BI](https://github.com/brenocoltri/PowerBI_Relatorio_de_Vendas)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Relatório interativo com a receita ao longo do tempo, por loja, cidade, categoria e produto. Os dados vêm de Excel e PDF, tratados no Power Query e organizados em um modelo estrela.
 
-### 🧠 Machine Learning & Estatística
-
-- Modelos preditivos (classificação, regressão, clustering)
-- Análise de séries temporais e previsão de demanda
-- Testes de hipótese e inferência estatística
-- Feature Engineering e seleção de variáveis
-- Aplicação do DMAIC com análise estatística (Green Belt)
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Dados & Visualização
-
-- Análise exploratória de dados (EDA) com Python
-- Dashboards interativos e relatórios gerenciais em Power BI
-- Pipelines ETL e orquestração de dados
-- Governança de Dados, qualidade e catálogo (LGPD)
-- Processamento distribuído com Spark e Databricks
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 🌟 Projetos em Destaque
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 Predição de Churn de Clientes
-
-Modelo de Machine Learning para prever evasão de clientes, utilizando técnicas de ensemble e análise de importância de variáveis com SHAP.
-
-**Destaques:**
-- Acurácia de 94% com XGBoost otimizado
-- Feature Engineering a partir de dados transacionais
-- Interpretabilidade com SHAP values
-- Pipeline completo de treinamento e avaliação
-
-**Stack:** Python, Scikit-learn, XGBoost, SHAP, Pandas  
-**Status:** ✅ Completo
-
-</td>
-<td width="50%" valign="top">
-
-### 📊 Dashboard Financeiro Gerencial
-
-Dashboard interativo em Power BI com KPIs financeiros, análise de receita, despesas e projeções com drill-down por período e categoria.
-
-**Destaques:**
-- Modelagem de dados com Star Schema
-- Medidas DAX avançadas para análise temporal
-- Filtros dinâmicos e navegação entre páginas
-- Atualização automática via gateway
-
-**Stack:** Power BI, DAX, SQL, Modelagem de Dados  
-**Status:** ✅ Completo
-
-</td>
-</tr>
-</table>
-
-
----
+**Tecnologias:** Power BI, DAX, Power Query
 
 ## ⚡ Stack & Tecnologias
 
@@ -181,78 +95,30 @@ Dashboard interativo em Power BI com KPIs financeiros, análise de receita, desp
 </tr>
 </table>
 
----
-
-## 🎯 Competências Principais
-
-<div>
-
-| 📊 Análise de Dados | 🤖 Machine Learning | 📈 Estatística | 🔐 Governança |
-|:---:|:---:|:---:|:---:|
-| Pandas & NumPy | Classificação & Regressão | Testes de Hipótese | LGPD & Compliance |
-| EDA & Feature Eng. | Ensemble & Boosting | Séries Temporais | Qualidade de Dados |
-| SQL & Power BI | NLP & Deep Learning | ANOVA & Regressão | Catálogo & Linhagem |
-| ETL & Pipelines | MLOps & Deploy | Inferência Bayesiana | Mascaramento |
-
-| 💾 Big Data | 🏅 Green Belt | 📊 Visualização | 🐍 Programação |
-|:---:|:---:|:---:|:---:|
-| Apache Spark | DMAIC | Power BI | Python |
-| Hadoop & HDFS | Controle Estatístico | Matplotlib & Seaborn | SQL |
-| Databricks | Capacidade de Processo | Plotly & Dash | R |
-| Data Lake | Melhoria Contínua | Storytelling | Git & Docker |
-
-</div>
-
----
-
-## 📊 Estatísticas do GitHub
-
-<div>
-
-<a href="https://github.com/brenocoltri">
-  <img height="100%" src="https://github-stats-extended.vercel.app/api?username=brenocoltri&show_icons=true&theme=dracula&hide_border=true&bg_color=0d1117&title_color=BD93F9&icon_color=BD93F9&text_color=c9d1d9&count_private=true" alt="GitHub Stats"/>
-  <img height="100%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=brenocoltri&theme=dracula&hide_border=true&bg_color=0d1117&title_color=BD93F9&text_color=c9d1d9&layout=compact&langs_count=8" alt="Top Langs"/>
-</a>
-
-</div>
-
-
----
-
-## 🎓 Formação e Certificações
-
-<div align="">
+## 🎓 Formação e certificações
 
 | 📚 Instituição | 🎯 Curso / Certificação | ✅ Status | 📜 Credencial |
 |:---:|:---|:---:|:---:|
-| **FATEC de ADAMANTINA** | Ciência de Dados | 🎓 Concluído | [ Ver Diploma ](#) |
+| **FATEC de ADAMANTINA** | Ciência de Dados | 🎓 Concluído | Em breve |
 | **RL&ASSOCIADOS** | Lean Six Sigma Green Belt | ✅ Certificado | [ Ver Certificado ](https://www.linkedin.com/in/brenocoltri/overlay/Certifications/1618244894/treasury/?profileId=ACoAADisNTUBUmB8m2ontQ7vawMjZnHx0TExL0o) |
 | **SAMSUNG OCEAN** | Desenvolvimento Ágil - Framework Scrum | ✅ Certificado | [ Ver Certificado ](https://oceanbrasil.com/certificado/cmsnf1083000gssabtxa53d6q_7145) |
 | **SAMSUNG OCEAN** | Usando Chats Inteligentes para Análise de Dados e Machine Learning | ✅ Certificado | [ Ver Certificado ](https://oceanbrasil.com/certificado/cms7m3zu9000r39e0zo0hzaz4_7142) |
 | **SAMSUNG OCEAN** | Fundamentos de Deep Learning: Conceitos e Implementações em Python | ✅ Certificado | [ Ver Certificado ](https://oceanbrasil.com/certificado/cmrpi9sg8000f5857qn44dr3g_7132) |
 | **SAMSUNG OCEAN** | Introdução à IA para Digital Health | ✅ Certificado | [ Ver Certificado ](https://oceanbrasil.com/certificado/cmndrydnf000xcak6di2c0qnx_6756) |
 | **SAMSUNG OCEAN** | Ciência de Dados: Processamento de Linguagem Natural e Mineração de Opinião em Python | ✅ Certificado | [ Ver Certificado ](https://oceanbrasil.com/certificado/cmeu0n4ev000odl5dv09vq4y8_6148) |
-| **SAMSUNG OCEAN** | Fundamentos de lA Generativa e Chats Inteligentes: Conceitos e Implementações em Python | ✅ Certificado | [ Ver Certificado ](https://oceanbrasil.com/certificado/cmfdl0ufw000pxlwzgusoieui_6182) |
-
-</div>
-
----
+| **SAMSUNG OCEAN** | Fundamentos de IA Generativa e Chats Inteligentes: Conceitos e Implementações em Python | ✅ Certificado | [ Ver Certificado ](https://oceanbrasil.com/certificado/cmfdl0ufw000pxlwzgusoieui_6182) |
 
 ## 📫 Contato
-
-<div align="">
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brenocoltri/)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brenocoltri312@gmail.com)
 
 ---
 
-**Sempre explorando dados, construindo modelos e buscando insights.**  
+**Sempre explorando dados, construindo modelos e buscando insights.**
 
 <img src="https://komarev.com/ghpvc/?username=brenocoltri&color=BD93F9&style=for-the-badge&label=VISITANTES+DO+PERFIL" alt="Profile views"/>
 
-*"Sem dados, você é apenas mais uma pessoa com uma opinião." — W. Edwards Deming*
-
-</div>
+*"Sem dados, você é apenas mais uma pessoa com uma opinião." — frase atribuída a W. Edwards Deming*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
